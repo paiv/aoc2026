@@ -2,23 +2,15 @@
 using DataStructures
 
 
-function parsenotes(text)
-    parse.(Int, split(text))
-end
-
-
-function part1(data)
-    nums = parsenotes(data)
-    kv = nlargest(counter(nums), 3)
+function solve(f, text; N=3)
+    v = parse.(Int, split(text))
+    kv = f(counter(v), N)
     first.(kv) |> prod
 end
 
 
-function part2(data)
-    nums = parsenotes(data)
-    kv = nsmallest(counter(nums), 3)
-    first.(kv) |> prod
-end
+part1(s) = solve(nlargest, s)
+part2(s) = solve(nsmallest, s)
 
 
 function @main(args)
