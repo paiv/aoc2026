@@ -6,3 +6,5 @@ Advent of Code 2026 — paiv
 
 <img src="docs/day6.svg" width="128"> <img src="docs/day7.svg" width="128">
 
+<img src="docs/day9.png" width="128">
+
